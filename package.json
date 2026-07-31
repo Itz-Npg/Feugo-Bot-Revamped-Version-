@@ -55,7 +55,7 @@
     "kazagumo-deezer": "^2.0.2",
     "kazagumo-filter": "^2.0.0",
     "kazagumo-spotify": "^2.0.1",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "log-update": "^6.0.0",
     "module-alias": "^2.2.3",
     "moment": "^2.29.4",
